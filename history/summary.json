@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 207,
     "timeDay": 123,
-    "timeWeek": 242,
+    "timeWeek": 254,
     "timeMonth": 214,
     "timeYear": 207,
     "dailyMinutesDown": {}
@@ -24,21 +24,21 @@
     "slug": "caddsign",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "99.74%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "99.75%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.97%",
     "time": 1086,
     "timeDay": 427,
-    "timeWeek": 465,
-    "timeMonth": 550,
+    "timeWeek": 455,
+    "timeMonth": 549,
     "timeYear": 1086,
     "dailyMinutesDown": {
       "2026-11-16": 18,
       "2026-11-21": 6,
       "2026-12-13": 8,
       "2026-12-15": 8,
-      "2026-12-18": 11
+      "2026-12-18": 10
     }
   }
 ]
