@@ -22,24 +22,24 @@
     "url": "https://www.caddsign.nl",
     "icon": "https://icons.duckduckgo.com/ip3/www.caddsign.nl.ico",
     "slug": "caddsign",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "98.92%",
-    "uptimeWeek": "99.69%",
-    "uptimeMonth": "99.92%",
+    "uptimeDay": "98.52%",
+    "uptimeWeek": "99.63%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "99.96%",
-    "time": 1073,
-    "timeDay": 431,
-    "timeWeek": 454,
-    "timeMonth": 543,
-    "timeYear": 1073,
+    "time": 1070,
+    "timeDay": 447,
+    "timeWeek": 460,
+    "timeMonth": 545,
+    "timeYear": 1070,
     "dailyMinutesDown": {
       "2026-11-16": 18,
       "2026-11-21": 6,
       "2026-12-13": 8,
       "2026-12-15": 8,
       "2026-12-18": 10,
-      "2026-12-19": 6
+      "2026-12-19": 12
     }
   }
 ]
